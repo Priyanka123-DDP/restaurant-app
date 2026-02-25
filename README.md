@@ -68,3 +68,59 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+
+
+
+
+
+# UNI Resto Cafe – Restaurant App 🍽️
+
+A responsive restaurant menu web application built with **React JS**, featuring dynamic categories, dish details, cart functionality, and real-time updates.
+
+---
+
+## 🌟 Features
+
+- Fetches restaurant data from a **REST API**
+- Displays **restaurant name** and **menu categories dynamically**
+- Shows **dish details** including:
+  - Name
+  - Description
+  - Price & Currency
+  - Calories
+  - Availability
+  - Image
+- **Customizations available** for dishes with addons
+- **Cart functionality**:
+  - Increment/decrement dish quantity
+  - Total cart count updates dynamically
+- Responsive **mobile and web interface**
+- Clean, maintainable React code
+
+---
+
+## 🖥️ Screenshots
+
+### Mobile View
+![Mobile View](https://res.cloudinary.com/dupvp9gj9/image/upload/v1688464567/Restaurant_page_movie-view_dqv1fl.png)
+
+### Web View
+![Web View](https://res.cloudinary.com/dupvp9gj9/image/upload/v1688464566/Restaurant_page_web-view_l7snar.png)
+
+---
+
+## 🔗 Live Demo
+
+[Click here to view the live app](https://fascinating-jelly-ea00ea.netlify.app/)
+
+---
+
+## 💻 Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Priyanka123-DDP/restaurant-app.git
